@@ -25,7 +25,7 @@ This library encloses all available global localization methods. Currently it su
 <QRcodes>
 ```
 
-  * Put QR-Codes using following template:
+  * Add QR-Codes using following template:
 ```xml
 <QR> <!-- Open QR-Code -->
 <!-- QR-Code position -->
