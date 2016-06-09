@@ -6,14 +6,15 @@ This library encloses all available global localization methods. Currently it su
 
 ### Input & output:
 1. Specify QR-Code map file path:
- * **rapp::object::qr_code_3d** QRcodes
- * **std::vector<std::vector<float>>** camera_to_robot_matrix 
+ * **rapp::object::qr_code_3d** QRcodes - delivered by [rapp::robot::vision::qr_code_detection](https://github.com/rapp-project/rapp-robots-api/tree/cpp/cpp/includes/rapp-robots-api/vision) method.
+ * **std::vector<std::vector<float>>** camera_to_robot_matrix - delivered by [rapp::robot::navigation::get_transform](https://github.com/rapp-project/rapp-robots-api/tree/cpp/cpp/includes/rapp-robots-api/navigation) method.
  * **std::istream** * MapPath
-1. Input [qr_code_map](https://github.com/rapp-project/rapp-api/tree/wut_devel/cpp/includes/objects/qr_code_map) object:
- * **rapp::object::qr_code_3d** QRcodes
- * **std::vector<std::vector<float>>** camera_to_robot_matrix 
+2. Input [qr_code_map](https://github.com/rapp-project/rapp-api/tree/wut_devel/cpp/includes/objects/qr_code_map) object:
+ * **rapp::object::qr_code_3d** QRcodes - delivered by [rapp::robot::vision::qr_code_detection](https://github.com/rapp-project/rapp-robots-api/tree/cpp/cpp/includes/rapp-robots-api/vision) method.
+ * **std::vector<std::vector<float>>** camera_to_robot_matrix - delivered by [rapp::robot::navigation::get_transform](https://github.com/rapp-project/rapp-robots-api/tree/cpp/cpp/includes/rapp-robots-api/navigation) method. 
  * **rapp::object::qr_code_map** QRmap
-
+3. Output:
+ * **rapp::object::pose** 
 ### Create QR-Code map:
 1. Determine 3D poses of every QR-Code with respect to your environment map origin (origin of the map is set in its .yaml file).
 2. Compose .xml file as follows:
