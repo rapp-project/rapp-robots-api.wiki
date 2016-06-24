@@ -18,7 +18,7 @@ This library encloses all available global localization methods. Currently it su
 ### Create QR-Code map:
 1. Determine 3D poses of every QR-Code with respect to your environment map origin (origin of the map is set in its .yaml file).
    QR-Code frame orientation is depictured as follows:
-<img src="https://github.com/rapp-project/rapp-robots-api/wiki/qrcode.png" alt="Rapp_path_planner incon" align="right"  width="350" />	
+<img src="https://github.com/rapp-project/rapp-robots-api/wiki/qrcode.png" alt="QR-Code frame" width="150" />	
 
 2. Compose .xml file as follows:
 
